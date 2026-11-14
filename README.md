@@ -5,13 +5,12 @@
 [![CI](https://github.com/moonetix/discord-rewards-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/moonetix/discord-rewards-bot/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Docs](https://img.shields.io/badge/docs-docs.moonetix.com-004ABB)](https://docs.moonetix.com/postbacks)
-[![Get keys](https://img.shields.io/badge/get%20keys-moonetix.com-004ABB)](https://moonetix.com/register?from=github-discord-rewards-bot)
 [![Node 22](https://img.shields.io/badge/node-22-339933)](https://moonetix.com/academy/integrations/discord-bot-offerwall)
 [![Zero dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)](https://moonetix.com/industries/discord)
 
 A Discord app built on the HTTP Interactions endpoint, with `/earn` and `/balance`, a private earn page on your site with the [Moonetix](https://moonetix.com) offerwall, and a postback handler that credits coins. Moonetix is an affiliate network: your members earn your own currency by completing offers, and you earn per completed offer.
 
-> **Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-discord-rewards-bot**
+> To run it you need your Moonetix App ID and keys: see [Get started](#get-started).
 
 ## Design choices
 
@@ -181,7 +180,7 @@ The offerwall iframe only loads on https pages of the website you registered for
 
 ## Get started
 
-**Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-discord-rewards-bot**
+Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-discord-rewards-bot
 
 Every publisher application is reviewed by hand. Once you are approved, add your site as an app, set your coin name and rate, and paste the keys into `.env`.
 
