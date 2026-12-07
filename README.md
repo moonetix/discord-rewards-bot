@@ -58,7 +58,7 @@ Then:
 
 1. In the Discord Developer Portal, set Interactions Endpoint URL to `https://YOUR_HOST/interactions`. Discord sends a signed PING and a request with a bad signature to check it. This server answers both correctly.
 2. In the Moonetix dashboard, open Offerwalls, your offerwall, Integration, and copy the App ID and link hash salt into `.env`.
-3. On the Postback page, copy the postback secret key into `.env` and save this postback URL:
+3. In the Postback section of your offerwall, copy the postback secret key into `.env` and save this postback URL:
 
 ```
 https://YOUR_HOST/moonetix/postback?user={user_id}&tx={transaction_id}&event={event_id}&status={status}&reward={reward}&payout={payout}&offer={offer_name}&hash={hash}
@@ -76,7 +76,7 @@ npm run link-account -- --discord YOUR_DISCORD_USER_ID --name Ana --age-16-plus
 | `SITE_URL` | yes | none | Public address of your site. The earn page is `SITE_URL/earn`. Cookies are `Secure` when it starts with `https://`. |
 | `MOONETIX_APP_ID` | yes | none | App ID from the Integration section. |
 | `MOONETIX_LINK_SALT` | yes | none | Link hash salt from the Integration section. |
-| `MOONETIX_POSTBACK_KEY` | yes | none | Postback secret key from the Postback page. |
+| `MOONETIX_POSTBACK_KEY` | yes | none | Postback secret key from the Postback section of your offerwall. |
 | `DISCORD_APPLICATION_ID`, `DISCORD_BOT_TOKEN` | for `register-commands` | none | Only read by `scripts/register-commands.js`. |
 | `DISCORD_GUILD_ID` | no | empty | Registers the commands in one server, where they show up right away. Empty means global. |
 | `LINK_ACCOUNT_URL` | no | `SITE_URL/account` | Your page where members link Discord. |
@@ -152,7 +152,7 @@ npx github:moonetix/postback-tester --preset moonetix \
 1. Link your own Discord account to a test site account and run `/earn` in your server. Only you see the reply.
 2. Open the earn page. In the dashboard, open Offerwalls, your offerwall, Integration, and use Check a link to compare Test a link for your site account ID with the link on the page.
 3. Click Send a test postback for that account ID with status 1. This server credits test postbacks for real account IDs, so `/balance` goes up once. A retry of the same transaction changes nothing.
-4. A status 2 test gets a new `test_` transaction ID that was never credited, so the server answers 200 and changes nothing. The Postback page has the same test sender.
+4. A status 2 test gets a new `test_` transaction ID that was never credited, so the server answers 200 and changes nothing. The Postback section has the same test sender.
 5. Open the offerwall from a normal home or mobile connection. VPNs, proxies, Tor and data center networks see a block page.
 6. Before launch, remove the test rewards from your test account.
 
